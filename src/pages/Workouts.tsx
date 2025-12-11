@@ -1,21 +1,5 @@
 import Header from '@/components/Header';
 import { MadeWithApplaa } from '@/components/made-with-applaa';
-
-const Workouts = () => {
-  return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-purple-50">
-      <Header />
-      <div className="container mx-auto px-4 py-12">
-        <h1 className<dyad-problem-report summary="4 problems">
-<problem file="src/App.tsx" line="16" column="22" code="2307">Cannot find module './pages/Workouts' or its corresponding type declarations.</problem>
-<problem file="src/App.tsx" line="17" column="22" code="2307">Cannot find module './pages/Progress' or its corresponding type declarations.</problem>
-<problem file="src/App.tsx" line="18" column="21" code="2307">Cannot find module './pages/Profile' or its corresponding type declarations.</problem>
-<problem file="src/pages/NotFound.tsx" line="1" column="29" code="2307">Cannot find module 'react-router-dom' or its corresponding type declarations.</problem>
-</dyad-problem-report>I'll create the missing page components:
-
-<applaa-write path="src/pages/Workouts.tsx" description="Workouts page">
-import Header from '@/components/Header';
-import { MadeWithApplaa } from '@/components/made-with-applaa';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Activity, Clock, Flame, Play } from 'lucide-react';
